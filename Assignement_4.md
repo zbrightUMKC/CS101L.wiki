@@ -1,0 +1,14 @@
+In this program you are going to simulate a slot machine in Pierson Hall.  The slot machine has 3 reels and each reel will have numbers ranging from 1 to 10.  The user can choose how many chips they start out with.  They are allowed to wager between 1 to the amount of bank they currently have on each spin.  If they match 3 numbers, they will win 10 times their wager.  If they match 2 numbers they will win 3 times their wager.
+You will start out with lab05.py program.  Notice that it has been stubbed out with functions and much of the main program has been written.  Most of your work will just be in making each function work correctly.  This can help you see how you can break a program down into smaller sub-problems which makes design and testing much easier. All of these functions have been stubbed out to return a literal value.  You can actually run the program and see it running. For testing below, make sure that any functions are before the if __name__ == “__main__” section and anything in the main portion of the program is indented under this if statement.
+
+Ans: ![Image 1](https://github.com/zbrightUMKC/CS101L/blob/main/Assignment_4/Screenshots/Lab4Code1.jpg)
+![Image 2](https://github.com/zbrightUMKC/CS101L/blob/main/Assignment_4/Screenshots/Lab4Code2.jpg) 
+![Image 3](https://github.com/zbrightUMKC/CS101L/blob/main/Assignment_4/Screenshots/Lab4Code3.jpg)
+
+The main structure of the program was already provided for us so there was not many changes needed there. The really challenge of this lab was defining each function properly. The first function 'play_again()' gave me the most trouble. I tried copying a snippet of my code from lab 3 and changing it to fit here, but couldn't get it to work (I left it in the code, commented out, to remember what didn't work). The solution was to use an always True while loop, with a nested if-statement that will allow the loop to break with return statements. I used that same logic structure for 'get_wager()' and 'get_bank()'. The other functions really only required basic if-statements.
+
+Once all the functions were defined there were a couple of small changes and additions that needed to be made to the main code for the game to work as desired. I imported the random library to generate the individual slot results. I also initialized a bank_start, bank_max, and counter variable. These last three variables were needed for the final results message to display the correct values. I set bank_start to the first given bank value, used an if-statement to make sure bank_max is always the largest value bank has ever been, and set the counter to iterate every round. One more change was needed in a while loop, to make it conditional on the player still having chips in the bank left to wager.
+
+![Image 4](https://github.com/zbrightUMKC/CS101L/blob/main/Assignment_4/Screenshots/Lab4Terminal.jpg)
+
+The game runs as required. 
